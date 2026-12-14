@@ -1,5 +1,5 @@
 Student Management System
-Project status: Reviewed
+Project status: Developed
 This project manages student records.
 Developed by: TeamG211
 Feature 1: Search students by ID.
